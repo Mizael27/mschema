@@ -1,0 +1,4 @@
+/target/
+/node_modules/
+/drawdb-main-only-to-analyze/
+*.drawdb~
